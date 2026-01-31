@@ -1,0 +1,6 @@
+order_id,customer_name,product,category,price,quantity,order_date,city,payment_mode
+1001,Ravi,Mobile,Electronics,15000,1,2024-01-10,Chennai,UPI
+1002,Anu,Laptop,Electronics,55000,1,2024-01-11,Bangalore,Card
+1003,Karthik,Headphones,Accessories,2000,2,2024-01-12,Hyderabad,COD
+1004,Priya,Mobile,Electronics,14000,1,2024-01-13,Chennai,UPI
+1005,Suresh,Smartwatch,Accessories,5000,1,2024-01-14,Coimbatore,Card
